@@ -79,7 +79,7 @@ demo.queue().launch(share=True, server_port=int(os.environ['PORT4']))
 ```
 
 ### OUTPUT:
-<img width="1886" height="1008" alt="image" src="https://github.com/user-attachments/assets/070cc2fd-617f-4757-bb45-b41796c64d47" />
+<img width="1915" height="973" alt="image" src="https://github.com/user-attachments/assets/6a5ab60e-9d71-4a8d-913e-84c9b512471f" />
 
 
 ### RESULT:
